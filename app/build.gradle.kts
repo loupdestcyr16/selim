@@ -6,7 +6,7 @@ plugins {
 android {
     namespace = "fr.isen.selim.thegreatestcocktailapp"
     compileSdk {
-        // Configuration pour Android 16 (Baklava) / API 36
+        
         version = release(36) {
             minorApiLevel = 1
         }
@@ -57,10 +57,10 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
 
-    // CORRECTION ICI : Retour à la version 2.7.0 compatible
+   
     implementation("io.coil-kt:coil-compose:2.7.0")
 
-    // Tes autres outils réseau
+    
     implementation("com.squareup.retrofit2:retrofit:2.9.0")
     implementation("com.squareup.retrofit2:converter-gson:2.9.0")
     implementation("androidx.navigation:navigation-compose:2.8.5")
